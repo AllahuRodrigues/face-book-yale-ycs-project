@@ -1,0 +1,34 @@
+# Python cache/venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+.venv/
+venv/
+
+# Virtualenv / Pipenv
+env/
+ENV/
+.venv/
+
+# Playwright / browser state
+browser_cache/
+state.json
+
+# Data & output
+students.csv
+raw_page.html
+
+# FastAPI / Uvicorn / temp files
+*.pid
+*.sock
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
