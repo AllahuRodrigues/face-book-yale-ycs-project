@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Yale Facebook Scraper - Limited to 10 students
 Scrapes exactly 10 students from Yale Facebook and saves to students.csv
